@@ -1,0 +1,17 @@
+{
+  "name": "athul",
+  "version": "1.0.0",
+  "description": "the best pakage",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+   "start":"node index.js",
+   "dev":"nodemon"
+  },
+  "keywords": [],
+  "author": "athulwebdev",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
